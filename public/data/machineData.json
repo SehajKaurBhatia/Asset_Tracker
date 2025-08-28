@@ -1,0 +1,39 @@
+{
+  "vehicles": [
+    {
+      "type": "Excavator",
+      "vehicleId": "CAT-EX-101",
+      "engineHoursPerDay": 8,
+      "idleHoursPerDay": 2,
+      "operatingDays": 25
+    },
+    {
+      "type": "Bulldozer",
+      "vehicleId": "CAT-BD-202",
+      "engineHoursPerDay": 10,
+      "idleHoursPerDay": 3,
+      "operatingDays": 28
+    },
+     {
+      "type": "Motor Graders",
+      "vehicleId": "CAT-BD-302",
+      "engineHoursPerDay": 12,
+      "idleHoursPerDay": 3.6,
+      "operatingDays": 38
+    },
+     {
+      "type": "Track Loaders",
+      "vehicleId": "CAT-BD-402",
+      "engineHoursPerDay": 7,
+      "idleHoursPerDay": 4,
+      "operatingDays": 25
+    },
+     {
+      "type": "Crane",
+      "vehicleId": "CAT-BD-502",
+      "engineHoursPerDay": 15,
+      "idleHoursPerDay": 3.8,
+      "operatingDays": 20
+    }
+  ]
+}

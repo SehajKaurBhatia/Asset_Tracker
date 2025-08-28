@@ -1,0 +1,120 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+#  {/* {sucess&(
+#             <div className='mb-4 p-3 bg-black w-[100px] h-[50px] text-white'>
+#                 Success!
+#             </div>
+#         )} */}
+#       {/* <form onSubmit={handleSubmit}  className="bg-gray-900 p-8 rounded-2xl shadow-xl w-full max-w-lg border-2 border-orange-500">
+#         <h2 className="text-2xl font-bold mb-6 text-center text-orange-500">
+#           Vehicle Demand Form
+#         </h2>
+
+#         {/* Customer Name */}
+#         <div className="mb-4">
+#           <label className="block mb-1">Customer Name</label>
+#           <input
+#             type="text"
+#             placeholder="Enter your name"
+#             className="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none"
+#           />
+#         </div>
+
+#         {/* Phone Number */}
+#         <div className="mb-4">
+#           <label className="block mb-1">Phone Number</label>
+#           <input
+#             type="tel"
+#             placeholder="Enter phone number"
+#             className="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none"
+#           />
+#         </div>
+
+#         {/* Location (Indian States) */}
+#         <div className="mb-4">
+#           <label className="block mb-1">Location (State)</label>
+#           <select className="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none">
+#             <option>Select State</option>
+#             {states.map((state, index) => (
+#               <option key={index} value={state}>
+#                 {state}
+#               </option>
+#             ))}
+#           </select>
+#         </div>
+
+#         {/* Type of Construction */}
+#         <div className="mb-4">
+#           <label className="block mb-1">Type of Construction</label>
+#           <select className="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none">
+#             <option>Select Type</option>
+#             <option value="Mine">Mine</option>
+#             <option value="Building">Building</option>
+#             <option value="Road">Road</option>
+#             <option value="Other">Other</option>
+#           </select>
+#         </div>
+
+#         {/* Number of Equipments */}
+#         <div className="mb-4">
+#           <label className="block mb-1">Number of Equipments</label>
+#           <input
+#             type="number"
+#             placeholder="Enter quantity"
+#             className="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none"
+#           />
+#         </div>
+
+#         {/* Equipment Type */}
+#         <div className="mb-4">
+#           <label className="block mb-1">Type of Caterpillar Equipment</label>
+#           <select className="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none">
+#             <option>Select Equipment</option>
+#             {equipments.map((eq, index) => (
+#               <option key={index} value={eq}>
+#                 {eq}
+#               </option>
+#             ))}
+#           </select>
+#         </div>
+
+#         {/* Duration */}
+#         <div className="mb-6">
+#           <label className="block mb-1">Duration (in months)</label>
+#           <input
+#             type="number"
+#             placeholder="Enter duration"
+#             className="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:border-orange-500 outline-none"
+#           />
+#         </div>
+
+#         {/* Submit Button */}
+#         <button
+#           type="submit"
+#           className="w-full bg-orange-500 hover:bg-orange-600 text-black font-bold py-2 px-4 rounded-lg"
+#         >
+#           Submit Demand
+#         </button>
+#       </form> */}
